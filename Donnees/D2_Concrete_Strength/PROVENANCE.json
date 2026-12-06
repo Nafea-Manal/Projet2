@@ -1,0 +1,9 @@
+{
+  "id": "D2",
+  "source": "https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength",
+  "archive_url": "https://archive.ics.uci.edu/static/public/165/concrete+compressive+strength.zip",
+  "citation": "Yeh, I.-C. (1998). Concrete Compressive Strength. UCI. DOI 10.24432/C5PK67.",
+  "date": "2026-10-19",
+  "archive_sha256": "dad85d14de8aee4e07479daa774e6b569a313715b71a3b92c95a07cf91c2c9a7",
+  "controle": "1 030 lignes ; 8 variables explicatives et une cible de résistance."
+}

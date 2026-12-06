@@ -1,0 +1,9 @@
+{
+  "id": "D1",
+  "source": "https://archive.ics.uci.edu/dataset/186/wine+quality",
+  "archive_url": "https://archive.ics.uci.edu/static/public/186/wine+quality.zip",
+  "citation": "Cortez, P. et al. (2009). Wine Quality. UCI. DOI 10.24432/C56S3T.",
+  "date": "2026-10-19",
+  "archive_sha256": "3ed56667f4b828242bd732d7d1dd7f2861e54432239d7fa63877014cbb0304d4",
+  "controle": "1 599 vins rouges et 4 898 vins blancs ; 11 variables explicatives et quality."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "D7",
+  "source": "https://archive.ics.uci.edu/dataset/464/superconductivty+data",
+  "archive_url": "https://archive.ics.uci.edu/static/public/464/superconductivty+data.zip",
+  "citation": "Hamidieh, K. (2018). Superconductivty Data. UCI. DOI 10.24432/C53P47.",
+  "date": "2026-10-19",
+  "archive_sha256": "87f4490d73390ff94ee01dbf0d7d32abc80b22f2c803d471765cfc46a9f6371e",
+  "controle": "21 263 lignes ; 81 variables explicatives et critical_temp. Le fichier unique_m.csv est fourni avec train.csv."
+}
