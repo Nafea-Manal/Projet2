@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-11 12:28:20",
+  "audit": {
+    "jeu": "D2",
+    "fichiers_sources": {
+      "Concrete_Data.xls": "710076c66b9ca3f8050e7942f3dcbdbe04013534daeb0077ffd3079a52d8e0c4"
+    },
+    "n_lignes": 1030,
+    "n_variables_explicatives": 8,
+    "variables_explicatives": [
+      "ciment_kg_m3",
+      "laitier_kg_m3",
+      "cendres_kg_m3",
+      "eau_kg_m3",
+      "superplastifiant_kg_m3",
+      "gravier_kg_m3",
+      "sable_kg_m3",
+      "age_jours"
+    ],
+    "cible": "resistance_MPa",
+    "valeurs_manquantes_reelles": 0,
+    "lignes_doublons_exacts": 25,
+    "n_groupes_(unites_de_separation)": 996,
+    "variables_constantes": [],
+    "variables_non_numeriques": [],
+    "noms_originaux_des_colonnes": [
+      "Cement (component 1)(kg in a m^3 mixture)",
+      "Blast Furnace Slag (component 2)(kg in a m^3 mixture)",
+      "Fly Ash (component 3)(kg in a m^3 mixture)",
+      "Water  (component 4)(kg in a m^3 mixture)",
+      "Superplasticizer (component 5)(kg in a m^3 mixture)",
+      "Coarse Aggregate  (component 6)(kg in a m^3 mixture)",
+      "Fine Aggregate (component 7)(kg in a m^3 mixture)",
+      "Age (day)",
+      "Concrete compressive strength(MPa, megapascals) "
+    ]
+  },
+  "parametres": {
+    "graines": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "taux": [
+      0.05,
+      0.15,
+      0.3
+    ],
+    "mecanismes": [
+      "MCAR",
+      "MAR",
+      "MNAR"
+    ],
+    "methodes": [
+      "median",
+      "knn",
+      "missforest_like",
+      "acp_iterative",
+      "acp_iterative_reg"
+    ],
+    "test_size": 0.25,
+    "separation": "GroupShuffleSplit",
+    "pilote_MAR": "age_jours",
+    "n_arbres_missforest_like": 50,
+    "prediction": true
+  },
+  "traitements": [
+    "Aucune modification des fichiers originaux (lecture seule).",
+    "Cible exclue de l'ACP et de l'imputation (utilisee seulement pour la prediction).",
+    "Masquage applique apres la separation apprentissage/test, sur les cellules numeriques.",
+    "Valeurs vraies conservees uniquement pour l'evaluation."
+  ],
+  "environnement": {
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0"
+  }
+}

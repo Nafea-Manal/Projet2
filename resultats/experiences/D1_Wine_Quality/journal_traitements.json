@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-11 12:17:02",
+  "audit": {
+    "jeu": "D1",
+    "fichiers_sources": {
+      "winequality-red.csv": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+      "winequality-white.csv": "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+    },
+    "n_lignes": 6497,
+    "n_variables_explicatives": 11,
+    "variables_explicatives": [
+      "fixed acidity",
+      "volatile acidity",
+      "citric acid",
+      "residual sugar",
+      "chlorides",
+      "free sulfur dioxide",
+      "total sulfur dioxide",
+      "density",
+      "pH",
+      "sulphates",
+      "alcohol"
+    ],
+    "cible": "quality",
+    "valeurs_manquantes_reelles": 0,
+    "lignes_doublons_exacts": 1179,
+    "n_groupes_(unites_de_separation)": 5320,
+    "variables_constantes": [],
+    "variables_non_numeriques": [],
+    "n_rouges": 1599,
+    "n_blancs": 4898,
+    "remarque": "wine_type = metadonnee, exclue de l'ACP ; la cible quality est exclue de l'ACP"
+  },
+  "parametres": {
+    "graines": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "taux": [
+      0.05,
+      0.15,
+      0.3
+    ],
+    "mecanismes": [
+      "MCAR",
+      "MAR",
+      "MNAR"
+    ],
+    "methodes": [
+      "median",
+      "knn",
+      "missforest_like",
+      "acp_iterative",
+      "acp_iterative_reg"
+    ],
+    "test_size": 0.25,
+    "separation": "GroupShuffleSplit",
+    "pilote_MAR": "alcohol",
+    "n_arbres_missforest_like": 50,
+    "prediction": true
+  },
+  "traitements": [
+    "Aucune modification des fichiers originaux (lecture seule).",
+    "Cible exclue de l'ACP et de l'imputation (utilisee seulement pour la prediction).",
+    "Masquage applique apres la separation apprentissage/test, sur les cellules numeriques.",
+    "Valeurs vraies conservees uniquement pour l'evaluation."
+  ],
+  "environnement": {
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0"
+  }
+}
