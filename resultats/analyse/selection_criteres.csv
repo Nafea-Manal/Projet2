@@ -17,3 +17,12 @@ D2,MCAR,0.3,missforest_like,missforest_like,missforest_like,missforest_like
 D2,MNAR,0.05,missforest_like,missforest_like,missforest_like,acp_iterative_reg
 D2,MNAR,0.15,missforest_like,missforest_like,missforest_like,missforest_like
 D2,MNAR,0.3,missforest_like,missforest_like,missforest_like,missforest_like
+D7,MAR,0.05,missforest_like,missforest_like,missforest_like,
+D7,MAR,0.15,missforest_like,missforest_like,missforest_like,
+D7,MAR,0.3,missforest_like,missforest_like,missforest_like,
+D7,MCAR,0.05,missforest_like,missforest_like,missforest_like,
+D7,MCAR,0.15,missforest_like,missforest_like,missforest_like,
+D7,MCAR,0.3,missforest_like,acp_iterative_reg,acp_iterative_reg,
+D7,MNAR,0.05,missforest_like,missforest_like,missforest_like,
+D7,MNAR,0.15,missforest_like,acp_iterative_reg,missforest_like,
+D7,MNAR,0.3,missforest_like,missforest_like,missforest_like,

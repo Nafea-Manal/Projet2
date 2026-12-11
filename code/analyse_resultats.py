@@ -79,7 +79,10 @@ def main():
         util = None
         if {"ridge_rmse_mean", "rf_rmse_mean"} <= set(g.columns):
             util = (g["ridge_rmse_mean"] + g["rf_rmse_mean"]) / 2
-            choix["meilleure_utilite_predictive"] = util.idxmin()
+            if util.notna().any():
+                choix["meilleure_utilite_predictive"] = util.idxmin()
+            else:
+                util = None   # jeu lance avec --sans-prediction (ex. D7) : pas de critere predictif
         lignes.append(dict(zip(CLES, cle), **choix))
         if util is not None:
             best = util.min()
