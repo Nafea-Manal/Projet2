@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11 12:48:15",
+  "date": "2026-12-11 19:47:45",
   "audit": {
     "jeu": "D7",
     "fichiers_sources": {
@@ -99,7 +99,7 @@
     "variables_non_numeriques": [],
     "groupes": "colonne 'material' de unique_m.csv (meme formule chimique = meme groupe)",
     "sous_echantillon": {
-      "lignes_gardees": 3001,
+      "lignes_gardees": 2000,
       "graine": 12345,
       "methode": "tirage de groupes entiers"
     }
@@ -132,8 +132,8 @@
     "test_size": 0.25,
     "separation": "GroupShuffleSplit",
     "pilote_MAR": null,
-    "n_arbres_missforest_like": 30,
-    "prediction": true
+    "n_arbres_missforest_like": 20,
+    "prediction": false
   },
   "traitements": [
     "Aucune modification des fichiers originaux (lecture seule).",
