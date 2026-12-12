@@ -1,0 +1,6 @@
+git add resultats
+git commit -m "Resultats partiels D1"
+git push
+
+
+python code/run_experiences.py --jeu D1 --reprendre && python code/run_experiences.py --jeu D2 && python code/run_experiences.py --jeu D7 --max-lignes 2000 --n-arbres 20 --sans-prediction && python code/analyse_resultats.py && git add resultats && git commit -m "Resultats D1, D2, D7 et analyse" && git push
