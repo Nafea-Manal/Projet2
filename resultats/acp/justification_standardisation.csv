@@ -1,0 +1,4 @@
+jeu,rapport_variance_max_sur_min,variable_de_plus_grande_variance,part_de_cette_variable_dans_la_variance_totale_%,variance_expliquee_PC1_ACP_covariance_%,variance_expliquee_PC1_ACP_correlation_%,variable_dominante_sur_PC1_ACP_covariance,poids_de_cette_variable_sur_PC1_covariance_%
+D1,355283129.93390936,total sulfur dioxide,90.4,95.4,27.5,total sulfur dioxide,94.5
+D2,306.0803273658177,ciment_kg_m3,27.7,32.6,28.5,ciment_kg_m3,82.0
+D7,205243078.79426578,range_Density,22.0,62.4,38.9,wtd_gmean_Density,32.4

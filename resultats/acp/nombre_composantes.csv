@@ -1,0 +1,4 @@
+jeu,n_lignes,p_variables,k_70_pct_variance,k_kaiser_valeur_propre_sup_1,k_analyse_parallele,variance_cumulee_k70_%,variance_PC1_%,variance_PC2_%
+D1,6497,11,4,3,3,73.2,27.5,22.7
+D2,1030,8,4,4,3,75.6,28.5,17.7
+D7,21263,81,5,12,12,72.7,38.9,10.5
