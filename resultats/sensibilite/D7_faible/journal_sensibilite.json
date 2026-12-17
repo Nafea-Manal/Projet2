@@ -1,0 +1,29 @@
+{
+  "variables": [
+    "wtd_mean_ThermalConductivity",
+    "gmean_atomic_radius",
+    "wtd_std_atomic_mass",
+    "wtd_gmean_ElectronAffinity",
+    "wtd_std_FusionHeat",
+    "wtd_range_atomic_mass",
+    "std_Valence",
+    "entropy_Density",
+    "wtd_range_ElectronAffinity",
+    "std_Density"
+  ],
+  "correlation_absolue_moyenne": 0.12525179643674822,
+  "n_lignes": 2000,
+  "p": 10,
+  "partie": "correlation",
+  "graines": 5,
+  "taux": [
+    0.15,
+    0.3
+  ],
+  "mecanismes": [
+    "MCAR",
+    "MAR",
+    "MNAR"
+  ],
+  "max_lignes": 2000
+}

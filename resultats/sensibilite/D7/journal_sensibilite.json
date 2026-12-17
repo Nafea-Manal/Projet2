@@ -1,0 +1,17 @@
+{
+  "correlation_absolue_moyenne": 0.3248943145486711,
+  "n_lignes": 2000,
+  "p": 81,
+  "partie": "ncp",
+  "graines": 5,
+  "taux": [
+    0.15,
+    0.3
+  ],
+  "mecanismes": [
+    "MCAR",
+    "MAR",
+    "MNAR"
+  ],
+  "max_lignes": 2000
+}

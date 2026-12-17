@@ -1,0 +1,11 @@
+jeu,methode,nrmse_test,corr_frobenius,dist_proj_k70
+D7_faible,acp_iterative,1.328,1.816,0.286
+D7_faible,acp_iterative_reg,1.028,0.83,0.188
+D7_faible,knn,0.902,0.343,0.13
+D7_faible,median,1.083,0.713,0.169
+D7_faible,missforest_like,0.8,0.381,0.131
+D7_fort,acp_iterative,0.375,0.191,0.052
+D7_fort,acp_iterative_reg,0.326,0.097,0.039
+D7_fort,knn,0.337,0.075,0.045
+D7_fort,median,1.248,2.443,0.277
+D7_fort,missforest_like,0.248,0.082,0.029

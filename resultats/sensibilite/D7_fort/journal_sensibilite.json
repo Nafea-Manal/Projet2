@@ -1,0 +1,29 @@
+{
+  "variables": [
+    "wtd_entropy_atomic_radius",
+    "wtd_entropy_atomic_mass",
+    "wtd_entropy_Valence",
+    "entropy_Valence",
+    "entropy_fie",
+    "entropy_atomic_radius",
+    "number_of_elements",
+    "entropy_atomic_mass",
+    "entropy_FusionHeat",
+    "wtd_entropy_FusionHeat"
+  ],
+  "correlation_absolue_moyenne": 0.9148809236120838,
+  "n_lignes": 2000,
+  "p": 10,
+  "partie": "correlation",
+  "graines": 5,
+  "taux": [
+    0.15,
+    0.3
+  ],
+  "mecanismes": [
+    "MCAR",
+    "MAR",
+    "MNAR"
+  ],
+  "max_lignes": 2000
+}
