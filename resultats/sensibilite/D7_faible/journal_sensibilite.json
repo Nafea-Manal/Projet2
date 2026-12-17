@@ -11,7 +11,7 @@
     "wtd_range_ElectronAffinity",
     "std_Density"
   ],
-  "correlation_absolue_moyenne": 0.12525179643674822,
+  "correlation_absolue_moyenne": 0.12525179643674816,
   "n_lignes": 2000,
   "p": 10,
   "partie": "correlation",
